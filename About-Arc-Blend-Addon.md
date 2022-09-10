@@ -1,6 +1,6 @@
 ## Introduction
 
-***
+
 Welcome to Arc Blend Addon! Arc Blend Addon is a free and open-source blender addon.
 
 With Arc Blender addon, you can easily work on Blender. 
