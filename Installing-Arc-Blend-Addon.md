@@ -1,78 +1,80 @@
-Arc Blend addon is released approximately every week or day. You can keep up to date with the latest changes through the latest changes through the [commit section](https://github.com/stunmuffin/Arc_Blend/commits/main/ArcBlend.py).
+# Arc Blend
 
-## Version Requirements
-•For now we have 2 different version of this addon: 2.80.75 and 3.20.00
+•Blender version required : v2.80.75 and v3.20.00
+•Select your addon changes with blender version v2.80.75 or v3.20.00
 
-## Version Differences
-•Some of panels,operators and commands are not same and not stable
+•Main goal of this addon helps you to an easy modelling.
 
-## Which Version Stable?
-•Arc Blend 3.20.00 (Because written in this version)
+•A free and opensource Blender add-on to help with your models.
 
-## Download Arc Blend Addon
-1. Go to home page : https://github.com/stunmuffin/Arc_Blend
+# Changes
+• Added View3D Views to AB Modelling Panel
 
-2. And then click Code section.
+•Added negative values and soft values(changable values) to Manuel Axis ...
+(This change allow you to simple deform in any axis. No need to add empty objects)
 
-3. Local
+•Added AB Camera Panels
 
-4. Download Zip
+•Bug fixed Camera data's changed to Scene Cameras
 
-![Screenshot_2](https://user-images.githubusercontent.com/48792613/189480703-cd07b89d-0bb6-4911-bcd2-6d168ffbbea5.png)
+•Bug fixed AB Camera Panel and AB Modelling Panel > Cutter , object and collections now works properly.
 
-1. Downloaded file 
+•Added AB Light and AB Material Panel to addon.
 
-2. Click little "UP" arrow 
+• Working on pep8 code standarts.
 
-3. Then click "Show in folder"
+• Remesher problem fixed. Now it's available under the AB Proxy Panel (new name: REMESH)
 
-![Screenshot_3](https://user-images.githubusercontent.com/48792613/189480790-5c7a1158-7b73-4127-99c2-357d9502b867.png)
+• Modify Panel Removed! (11/14/2023)
+• Changed the main files now you can install from just zip file. Separated the code modules. (11/14/2023)
 
-1. Right click to Extract file.(If you don't have any extracting programs: go to [Winrar](https://www.win-rar.com/download.html?&L=0), or for [7Zip](https://www.7-zip.org/))
 
-2,3,4. Select Extract to  "Arc_Blend-main\"
-![Screenshot_4](https://user-images.githubusercontent.com/48792613/189480942-ea182c8c-e453-4ccc-99b2-2bccc158b985.png)
+• New Panel Added ( AB Color Palette) (11/26/2023)
 
-For now open Blender.
-1. Go to Edit
+![ColorPalette](https://github.com/stunmuffin/Arc_Blend/assets/48792613/0b92cf24-90c3-44bc-8c55-04ab28dcf43d)
 
-2. And then Preferences...
-![Screenshot_5](https://user-images.githubusercontent.com/48792613/189481248-024e652f-0b34-4bfb-94cf-46667f684a1c.png)
 
-1.) Go to "Addons" Section
 
-2.) And then click the "Install"
+# Installation
 
-3.) Go to "System" 
+1.) Go to main area :  https://github.com/stunmuffin/Arc_Blend
 
-4.) For me "Downloads" (if your downloaded file automatically goes to "Downloads" or you can find manually.)
+2.) Go to Code section.
 
-5.) Select the Folder one (not ".zip" file)
-![Screenshot_6](https://user-images.githubusercontent.com/48792613/189481408-6763aff7-5780-4efd-8072-2c5aa4095e64.png)
+![1](https://github.com/stunmuffin/Arc_Blend/assets/48792613/aba49807-8a13-4e2a-b0a8-a5060528b897)
 
-1.) Open again "Arc_Blend-main" folder
-![Screenshot_7](https://user-images.githubusercontent.com/48792613/189481608-6edc6d70-e969-4198-89e3-3556a604cf9d.png)
+3.) Download the file as a zip.
 
-1.)Select the version of addon for Blender version 3.20.00 select "ArcBlend.py"
+![2](https://user-images.githubusercontent.com/48792613/185794564-df033d43-b8bb-4f7c-a812-c43174fcb337.png)
 
-2.)Select the version of addon for Blender version 2.80.75 select "ArcBlend280.py"
+4.) Open your Blender. Edit >> Preferences
 
-3.) And Then click "Install Add-on"
+![3](https://user-images.githubusercontent.com/48792613/185794586-9e637b21-0b22-472e-bf38-eabeaea7f535.png)
 
-![Screenshot_8](https://user-images.githubusercontent.com/48792613/189481628-7ac3c6bf-1d30-4e86-9604-8ecf11bc725a.png)
+5.) Addons >> Install and chose the "ArcBlend.py" and Install Add-on.
 
-1.) If your blender not find the addon then you have to find automatically. Write search Filter "Arc_Blend_Tools"
 
-2.)Check on the box "Development: Arc_Blend_Tools"
+![5](https://github.com/stunmuffin/Arc_Blend/assets/48792613/38974ced-4dd6-4f82-8cb2-8c834baa12a0)
 
-![Screenshot_9](https://user-images.githubusercontent.com/48792613/189481778-d4538fed-39d8-4673-89b9-9bc508c0d83c.png)
 
-3.) Congrats! Addon succesfully load your blender. Just go to 3d view  press "N" key to open N panel and you will find there!
+6.)Go to search  area and type : "Arc Blend Tools" and enable to Add-on.
 
-![Screenshot_10](https://user-images.githubusercontent.com/48792613/189481892-2ea6778a-9282-4ad8-93f9-8729fe252a6e.png)
 
-Thank you for downloaded Arc Blend Add-on.
+![6](https://github.com/stunmuffin/Arc_Blend/assets/48792613/017320a8-1d7a-42d9-ac22-8f110a7bac55)
 
-If you get any trouble please reach me:
 
-[e-mail](ozgurhan38@gmail.com), [youtube](https://www.youtube.com/channel/UCSJBeR_jtG_LokYCtZrxkSg), [twitter](https://twitter.com/muffin_stun)
+
+7.)Congrats! You installed the addon. And go to blender and press "N" button to activate tool panel. Then you can see Arc Blend Tools there.
+
+![7](https://github.com/stunmuffin/Arc_Blend/assets/48792613/ea6bcbe7-120f-4ca6-9c76-d3a77dbe6e51)
+
+
+•Thank you for download and using Arc Blend Tools!
+
+•I hope you like it!
+
+•If you get any trouble you can reach me:
+
+•Gmail: karefr3ddy@gmail.com
+
+•Twitter: https://twitter.com/muffin_stun
