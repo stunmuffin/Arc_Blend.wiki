@@ -1,42 +1,5 @@
 # Arc Blend
 
-•Blender version required : v2.80.75 and v3.20.00
-•Select your addon changes with blender version v2.80.75 or v3.20.00
-
-•Main goal of this addon helps you to an easy modelling.
-
-•A free and opensource Blender add-on to help with your models.
-
-# Changes
-• Added View3D Views to AB Modelling Panel
-
-•Added negative values and soft values(changable values) to Manuel Axis ...
-(This change allow you to simple deform in any axis. No need to add empty objects)
-
-•Added AB Camera Panels
-
-•Bug fixed Camera data's changed to Scene Cameras
-
-•Bug fixed AB Camera Panel and AB Modelling Panel > Cutter , object and collections now works properly.
-
-•Added AB Light and AB Material Panel to addon.
-
-• Working on pep8 code standarts.
-
-• Remesher problem fixed. Now it's available under the AB Proxy Panel (new name: REMESH)
-
-• Modify Panel Removed! (11/14/2023)
-• Changed the main files now you can install from just zip file. Separated the code modules. (11/14/2023)
-
-
-• New Panel Added ( AB Color Palette) (11/26/2023)
-
-![ColorPalette](https://github.com/stunmuffin/Arc_Blend/assets/48792613/0b92cf24-90c3-44bc-8c55-04ab28dcf43d)
-
-
-
-# Installation
-
 1.) Go to main area :  https://github.com/stunmuffin/Arc_Blend
 
 2.) Go to Code section.
